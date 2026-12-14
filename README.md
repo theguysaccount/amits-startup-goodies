@@ -149,6 +149,10 @@ Whether you’re launching or scaling, this is everything I wish I had from day 
 - **Funding:** $1M for ~7%
 - **Deadline:** Rolling basis
 
+#### [Creditable Builder Program](https://creditable.vc/apply)
+- **Stage:** Any stage, including idea, pre-seed and seed. A deck is optional.
+- **Funding:** Selected builders can sign a [7% equity agreement](https://creditable.vc/builder-partnership) for a funded $200/month AI plan, network access and help applying for eligible credits. No cash amount is advertised.
+- **Deadline:** Applications open. No deadline listed.
 
 ## Overview
 Whether you’re launching or scaling, this is everything I wish I had from day one! Save this list to supercharge your startup journey.
